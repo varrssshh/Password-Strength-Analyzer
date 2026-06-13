@@ -1,0 +1,28 @@
+========== PASSWORD STRENGTH ANALYZER ==========
+
+Enter Password: duke
+
+========== PASSWORD ANALYSIS ==========
+
+✗ Password should contain at least 8 characters
+✗ Missing Uppercase Letter
+✓ Contains Lowercase Letter
+✗ Missing Number
+✗ Missing Special Character
+✓ Password Appears Unique
+
+========== RESULT ==========
+
+Password Strength: WEAK
+
+========== SUGGESTIONS ==========
+
+- Increase password length
+- Add uppercase letters
+- Add numbers
+- Add special characters
+
+Suggested Strong Password:
+Af6!ceyn9p
+
+Thank You For Using Password Strength Analyzer
